@@ -73,6 +73,8 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 **Copy Address** (`⇧⌘C`) strips tracking tags and click ids. Copy Original Address keeps them, and `⌥⇧⌘C` copies a Markdown link. Share sends a page as its link plus a card with its title, picture and address.
 
+**Capture Page** (File menu) copies what is on screen or the whole page as a picture, or saves the whole page as a PNG; File › Export as PDF… saves it as a PDF. All on your Mac. Pictures a page loads only as you scroll to them can be missing from the whole page.
+
 **Passwords** are saved in the macOS keychain and offered under the field, never auto-filled. A manager can take over instead: pick Bitwarden in Welcome or Settings › Passwords (macOS 15.4 or later), and its Chrome extension fills in sign-ins while Satori's own suggestions and save prompts switch off. Sign-in dialogs of password-protected folders can remember theirs. Welcome brings bookmarks and passwords over from Chrome, Arc, Dia, Helium, Brave, Edge, Opera, Comet, Atlas and other Chromium browsers in one tap; Bookmarks › ⋯ also imports bookmarks and history from Firefox, Zen and Safari (Safari's folder needs a one-time choice in an open panel, or Full Disk Access); passwords from those stay behind.
 
 ## Made for the Mac.
@@ -81,7 +83,7 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 **Bitwarden** runs as a Chrome extension on WebKit's own extension engine (macOS 15.4 or later). It installs from Welcome or Settings › Passwords, after its signature is checked and you press Install on the list of what it may do. It reaches only what its manifest asks for, and an update that adds permissions or sites asks again.
 
-**Panels.** Bookmarks, history and downloads open as searchable one-keystroke panels. A bookmark can point to a file on your Mac. The downloads list clears itself after the time you choose. Light, dark, or the Mac's own appearance.
+**Panels.** Bookmarks, history and downloads open as searchable one-keystroke panels. A bookmark can point to a file on your Mac. A download can be paused and goes on from where it stopped. The downloads list clears itself after the time you choose. Hold Back or Forward for the pages they pass through. Light, dark, or the Mac's own appearance.
 
 **Develop menu**, when you want one (Settings › General): Web Inspector (also `F12`), JavaScript console, page source, empty caches, JavaScript off per tab.
 
