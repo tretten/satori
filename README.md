@@ -61,7 +61,7 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 **Hide anything** (`⇧⌘H`). Per site, and it stays hidden.
 
-**Apple Intelligence** (macOS 26). A summary of an article in its language or yours, history search by meaning, and loose tabs sorted into spaces.
+**Apple Intelligence** (macOS 26). A summary of an article in its language or yours, history search by meaning, and loose tabs sorted into spaces. Edit › Check Writing (⌃⌘;, or right-click a text box) reads what you are typing for spelling, grammar and punctuation, and lists each fix beside the box to accept one by one or all at once; ⌘Z takes them back. English only, never in private tabs or password boxes.
 
 ## Quiet by default.
 
