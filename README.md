@@ -33,6 +33,8 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 ## Room for the page.
 
+**Command bar.** `⌘T` over a page brings up the address field as a card, and the new tab is made only when you press Return; Esc leaves nothing behind. `⌘L` and `⌘K` use the same card. An empty tab shows a haiku by Bashō, a new one each day, in English, Russian, Spanish, Chinese or the Japanese original, by your Mac's language.
+
 **Focus** (`⌃⌘S`). The tabs and the bar step aside and come back when you point at the edge.
 
 **Pull to reload.** Two fingers down on the trackpad at the top of a page, until the circle closes, then let go (Settings › Pull down to reload).
