@@ -79,11 +79,13 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 ## Made for the Mac.
 
-**Kensho.** Links from other apps open in a small window first, with the address on top, Open (`⌘O`) to keep the page and Close (`Esc`) to let it go. `⌘⌥N` opens an empty one from any app, and `⌘F` finds on its page. A chevron beside Open sends the window to another Space, or always opens that site's Kensho windows in one. Settings › General turns it off.
+**Kensho.** Links from other apps open in a small window first, and so does a link you ⇧-click on a page, with the address on top, Open (`⌘O`) to keep the page and Close (`Esc`) to let it go. `⌘⌥N` opens an empty one from any app, and `⌘F` finds on its page. A chevron beside Open sends the window to another Space, or always opens that site's Kensho windows in one. Settings › General turns it off.
 
 **Bitwarden** runs as a Chrome extension on WebKit's own extension engine (macOS 15.4 or later). It installs from Welcome or Settings › Passwords, after its signature is checked and you press Install on the list of what it may do. It reaches only what its manifest asks for, and an update that adds permissions or sites asks again.
 
-**Panels.** Bookmarks, history and downloads open as searchable one-keystroke panels. A bookmark can point to a file on your Mac. A download can be paused and goes on from where it stopped. The downloads list clears itself after the time you choose. Hold Back or Forward for the pages they pass through. Light, dark, or the Mac's own appearance.
+**Panels.** Bookmarks, history and downloads open as searchable one-keystroke panels. A bookmark can point to a file on your Mac. A download can be paused and goes on from where it stopped. The downloads list clears itself after the time you choose. Settings › General › Tidy file names takes copy numbers like (1), UUIDs and long hashes out of downloaded files' names; a file can take its original name back from its menu. Hold Back or Forward for the pages they pass through. Light, dark, or the Mac's own appearance.
+
+**Scripting** (Settings › General › Let scripts drive Satori, off by default). A tool on your Mac, such as Claude Code or Codex, drives Satori through `/Applications/Satori.app/Contents/Resources/bench`: `bench open URL` gives it a tab of its own, then `text`, `eval` (JavaScript), `click`, `type`, `submit` and `shot` work in that tab, and `close all` puts them away. Its tabs share your sign-ins. Your own tabs show only by title and address. It talks over a socket in your Library that only your user account can open, and needs Python 3 (Xcode Command Line Tools).
 
 **Develop menu**, when you want one (Settings › General): Web Inspector (also `F12`), JavaScript console, page source, empty caches, JavaScript off per tab.
 
