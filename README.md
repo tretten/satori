@@ -55,7 +55,7 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 **Translate Selection.** Select words and right-click for Translate Selection: a small card beside them shows the translation, in the language Translate Page uses for the site, with Copy. It runs on your Mac too.
 
-**Picture-in-picture** (`⇧⌘P`). Or on its own when you leave a tab playing video with sound (off in Settings › Tabs). Click a tab's speaker to mute it, or Mute in its menu to keep a whole site silent.
+**Picture-in-picture** (`⇧⌘P`), or "Picture in Picture" in a video's right-click menu for the system's own window. Or on its own when you leave a tab playing video with sound (off in Settings › Tabs). Click a tab's speaker to mute it, or Mute in its menu to keep a whole site silent.
 
 **Float video when you switch apps** (Settings › Tabs, off by default). When another app covers Satori's window, a playing video keeps playing in a small floating window above it, with a speed button (0.5× to 2×, also < and >), and returns to its tab when you come back.
 
