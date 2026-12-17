@@ -97,7 +97,7 @@ Type an address to go there, words to search (DuckDuckGo by default, changeable 
 
 **Your sites, as apps.** Keep a site you use every day in the Dock as its own app, with a simple toolbar and settings of its own.
 
-**Your own icon.** Put any picture in the Dock and the app switcher, one for the light look and one for the dark. Satori fits each into the shape of a Mac icon. Choose them in Settings › Appearance.
+**Your own icon.** Settings › Appearance › App Icon shows Satori's icons as tiles, with a separate choice for the light look and the dark: Default, Black, Dark, White, and Drop. Custom… puts any picture of yours in the Dock and the app switcher, fitted into the shape of a Mac icon.
 
 **Bitwarden works, more extensions to come.** Bitwarden runs as a Chrome extension on WebKit's own extension engine (macOS 15.4 or later). It installs from Welcome or Settings › Passwords, after its signature is checked and you press Install on the list of what it may do. It reaches only what its manifest asks for, and an update that adds permissions or sites asks again. Other Chrome extensions are switched off for now; they come back one at a time, as each is known to work.
 
